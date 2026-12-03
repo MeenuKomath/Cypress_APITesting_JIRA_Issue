@@ -1,0 +1,7 @@
+node_modules/
+cypress/reports/
+cypress/logs/
+cypress/screenshots/
+cypress/videos/
+.env
+.vs

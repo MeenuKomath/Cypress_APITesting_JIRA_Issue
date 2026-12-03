@@ -1,0 +1,19 @@
+{
+  "name": "cypressdemo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cypress.config.js",
+    "scripts": {
+    "test": "npx cypress run",
+    "posttest": "powershell -Command \"if (Test-Path 'cypress/reports/html/index.html') { Start-Process 'cypress/reports/html/index.html' }; if (Test-Path 'cypress/logs/cypress-logs.txt') { Get-Content 'cypress/logs/cypress-logs.txt' }\"",
+    "report:open": "powershell -Command \"Start-Process 'cypress/reports/html/index.html'\"",
+    "logs:view": "powershell -Command \"Get-Content 'cypress/logs/cypress-logs.txt'\""
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^16.5.0",
+    "cypress-mochawesome-reporter": "^5.0.0",
+    "cypress-terminal-report": "^7.5.0"
+  }
+}
